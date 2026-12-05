@@ -1,0 +1,6 @@
+[user]
+	name = Milena Barros
+	email = milenab80@users.noreply.github.com
+[alias]
+	st = status -sb
+	co = checkout
